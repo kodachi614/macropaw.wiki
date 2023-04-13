@@ -1,3 +1,2 @@
-# MacroPaw KnGXT
+The MacroPaw KnGXT is the original MacroPaw.
 
-This is the original MacroPaw.

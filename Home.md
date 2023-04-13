@@ -1,4 +1,4 @@
-# MacroPaw Keypads
+Welcome to the MacroPaw keypad project!
 
 "MacroPaw" is the name of a group of custom keypads built around a
 [Raspberry Pi RP2040] running [KMK firmware] based on [CircuitPython].
